@@ -1,0 +1,6 @@
+{
+  "name": "TakaEarning",
+  "description": "Bengali CPA and CPM Marketing Platform with local persistence, referral program, earnings dashboard, and various offers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
